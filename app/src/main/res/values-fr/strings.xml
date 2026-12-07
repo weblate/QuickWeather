@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-
 <!--
   ~   Copyright 2019 - 2026 Tyler Williamson
   ~
@@ -17,9 +16,7 @@
   ~
   ~   You should have received a copy of the GNU General Public License
   ~   along with QuickWeather.  If not, see <https://www.gnu.org/licenses/>.
-  -->
-
-<resources xmlns:tools="http://schemas.android.com/tools">
+  --><resources xmlns:tools="http://schemas.android.com/tools">
     <string name="onboarding_units_button_celsius">Celsius</string>
     <string name="format_feelslike">Ressenti %s</string>
     <string name="format_visibility">Visibilité %s</string>
@@ -243,4 +240,40 @@
     <string name="advanced_weather_details">Détails météo</string>
     <string name="advanced_weather_details_expanded">Étendu</string>
     <string name="advanced_weather_details_minimized">Minimisé</string>
+    <string name="error_network">Erreur de réseau</string>
+    <string name="text_direction_north">Nord</string>
+    <string name="text_direction_east">Est</string>
+    <string name="text_direction_south">Sud</string>
+    <string name="text_direction_west">Ouest</string>
+    <string name="text_direction_abbreviation_north">N</string>
+    <string name="text_direction_abbreviation_east">E</string>
+    <string name="text_direction_abbreviation_south">S</string>
+    <string name="text_direction_abbreviation_west">O</string>
+    <string name="advanced_translation">Traduction</string>
+    <string name="dialog_button_translate">Traduction</string>
+    <string name="weather_card_type_sun_moon">Soleil et Lune</string>
+    <string name="dialog_radar_theme_title">Choisir un thème</string>
+    <string name="dialog_batteryoptimization_title">Optimisation de la batterie</string>
+    <string name="text_moon_phase_new">Nouvelle Lune</string>
+    <string name="text_moon_phase_full">Pleine Lune</string>
+    <string name="text_moon_phase_waninggibbous">Lune gibbeuse décroissante</string>
+    <string name="text_moon_phase_lastquarter">Dernier quartier de Lune</string>
+    <string name="text_moon_phase_waningcrescent">Lune décroissante</string>
+    <string name="text_moon_phase_firstquarter">Premier quartier de Lune</string>
+    <string name="text_moon_phase_waxinggibbous">Lune gibbeuse croissante</string>
+    <string name="text_moon_phase_waxingcrescent">Lune croissante</string>
+    <string name="error_unknown">Erreur inconnue</string>
+    <string name="label_sunmoon_action">Alterner Soleil et Lune</string>
+    <string name="snackbar_battery_optimization">Veuillez désactiver l\'optimisation de la batterie pour garantir le bon fonctionnement de la tâche en arrière-plan</string>
+    <string name="dialog_batteryoptimization_text">QuickWeather nécessite un service en arrière-plan pour obtenir les données météorologiques. Ce service peut être ralenti ou interrompu pour optimiser la batterie. Veuillez désactiver l\'optimisation de la batterie pour QuickWeather.</string>
+    <string name="channel_background_work_description">Notifications requises pour une vérification des antécédents accélérée</string>
+    <string name="channel_background_work_name">Travaux préparatoires</string>
+    <string name="card_sunmoon_desc">Le lever du soleil aura lieu à %1$s et son coucher à %3$s. Le lever de la lune aura lieu à %4$s et son coucher à %5$s. La phase lunaire est %6$s</string>
+    <string name="notification_obtainingweather">Obtenir les prévisions météorologiques…</string>
+    <string name="advanced_translation_lt_description">Les alertes météo peuvent être traduites avec <a href="https://libretranslate.com/">LibreTranslate</a>. LibreTranslate est un service de traduction automatique open source. Veuillez consulter leur <a href="https://github.com/LibreTranslate/LibreTranslate">dépôt GitHub</a> pour obtenir des instructions sur l\'utilisation du service. Vous pouvez également acheter une clé API pour l\'utiliser avec votre instance par défaut.</string>
+    <string name="error_translation_unsupported">Traduction non prise en charge : %1$s vers %2$s</string>
+    <string name="error_translation_language_unsupported">Langue non prise en charge: %1$s</string>
+    <string name="error_server_result">Le serveur a renvoyé une erreur : %1$s</string>
+    <string name="error_server_connection">Impossible de se connecter au serveur : %1$s</string>
+    <string name="error_malformed_data">Le serveur a renvoyé des données malformées : %1$s</string>
 </resources>
