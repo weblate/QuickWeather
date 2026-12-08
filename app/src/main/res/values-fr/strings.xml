@@ -276,4 +276,6 @@
     <string name="error_server_result">Le serveur a renvoyé une erreur : %1$s</string>
     <string name="error_server_connection">Impossible de se connecter au serveur : %1$s</string>
     <string name="error_malformed_data">Le serveur a renvoyé des données malformées : %1$s</string>
+    <string name="format_distance_km_accessibility">%1$.1f kilomètres</string>
+    <string name="format_distance_nmi_accessibility">%1$.1f miles nautiques</string>
 </resources>
